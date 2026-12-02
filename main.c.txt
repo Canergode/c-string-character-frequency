@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int countcharacter(char word[],char target)
+{
+    int a_counter = 0;
+
+    for(int i = 0;word[i] != '\0';i++)
+    {
+       if(word[i] == target)
+       {
+           a_counter++;
+       }
+    }
+    return a_counter;
+}
+
+int main()
+{
+    char word[7] = "BANANA";
+    char target = 'A';
+    int result;
+
+    result = countcharacter(word,target);
+
+    printf("Character A %d times.\n",result);
+
+    return 0;
+}
